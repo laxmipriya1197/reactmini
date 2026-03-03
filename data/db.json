@@ -1,0 +1,29 @@
+{
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Believe you can and you're halfway there.",
+      "author": "Theodore Roosevelt"
+    },
+    {
+      "id": 2,
+      "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+      "author": "Winston Churchill"
+    },
+    {
+      "id": 3,
+      "text": "Dream big and dare to fail.",
+      "author": "Norman Vaughan"
+    },
+    {
+      "id": 4,
+      "text": "Do something today that your future self will thank you for.",
+      "author": "Sean Patrick Flanery"
+    },
+    {
+      "id": 5,
+      "text": "Start where you are. Use what you have. Do what you can.",
+      "author": "Arthur Ashe"
+    }
+  ]
+}
